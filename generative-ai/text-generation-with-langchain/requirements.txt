@@ -1,16 +1,16 @@
 # Create the workspace using the Local GenAI image.
 # This image includes all the required libraries to run the sample project, except for the ones explicitly listed below.
 ai-studio-blueprint-kit==0.1.1
-mlflow==3.10.1
+mlflow==3.11.1
 
 PyMuPDF==1.25.4
 feedparser==6.0.11
 newspaper3k==0.2.8
 listparser==0.20
-chromadb>=0.4.0
+chromadb>=1.5.9
 PyYAML>=6.0
 requests>=2.25.0
-langchain==0.3.27
+langchain==0.3.30
 langchain-core==0.3.76
 langchain-community==0.3.27
 langchain-text-splitters>=0.3.9
